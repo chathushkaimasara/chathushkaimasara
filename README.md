@@ -47,9 +47,3 @@ I am a software engineering and computer science student at the University of Pl
 ## 🌱 Currently Exploring
 * ⚙️ Advanced C# .NET Web API development for complex validation logic and rule compliance.
 * 🤖 Expanding AI endpoint integrations within cross-platform mobile applications.
-
----
-
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=chathushkaimasara&label=Profile%20Views&color=0e75b6&style=flat" alt="chathushkaimasara" />
-</div>
