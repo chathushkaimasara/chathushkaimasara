@@ -19,6 +19,7 @@ I am a software engineering and computer science student at the University of Pl
 **Languages & Frameworks**  
 ![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
@@ -45,7 +46,3 @@ I am a software engineering and computer science student at the University of Pl
 ## 🌱 Currently Exploring
 * ⚙️ Advanced C# .NET Web API development for complex validation logic and rule compliance.
 * 🤖 Expanding AI endpoint integrations within cross-platform mobile applications.
-
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=chathushkaimasara&label=Profile%20Views&color=0e75b6&style=flat" alt="chathushkaimasara" />
-</div>
