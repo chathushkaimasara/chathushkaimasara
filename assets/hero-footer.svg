@@ -1,14 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="880" height="84" viewBox="0 0 880 84" role="presentation">
   <defs>
     <linearGradient id="waveGrad1" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#2E3440" stop-opacity="0.85" />
-      <stop offset="50%" stop-color="#3B4252" stop-opacity="0.85" />
-      <stop offset="100%" stop-color="#5E81AC" stop-opacity="0.75" />
+      <stop offset="0%" stop-color="#211F30" stop-opacity="0.9" />
+      <stop offset="50%" stop-color="#302C47" stop-opacity="0.88" />
+      <stop offset="100%" stop-color="#6F5CC3" stop-opacity="0.8" />
     </linearGradient>
     <linearGradient id="waveGrad2" x1="100%" y1="0%" x2="0%" y2="0%">
-      <stop offset="0%" stop-color="#2E3440" stop-opacity="0.7" />
-      <stop offset="50%" stop-color="#4C566A" stop-opacity="0.6" />
-      <stop offset="100%" stop-color="#88C0D0" stop-opacity="0.35" />
+      <stop offset="0%" stop-color="#211F30" stop-opacity="0.75" />
+      <stop offset="50%" stop-color="#454064" stop-opacity="0.6" />
+      <stop offset="100%" stop-color="#D7D0F9" stop-opacity="0.4" />
     </linearGradient>
     <clipPath id="footerClip">
       <rect x="0" y="0" width="880" height="84" rx="12" />
