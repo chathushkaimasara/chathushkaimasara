@@ -24,7 +24,7 @@
 
 <table width="100%">
   <tr>
-    <td width="54%" valign="top">
+    <td width="50%" valign="top">
       <h3>🚀 About Me</h3>
       <p>🎓 Studying <strong>Software Engineering &amp; Computer Science</strong> at the <strong>University of Plymouth</strong></p>
       <p>📱 Specializing in cross-platform mobile apps with <strong>Flutter &amp; Dart</strong></p>
@@ -50,6 +50,7 @@
         🎨 <strong>Minimal UI Systems</strong><br />
         Designing clean, responsive prototypes and motion-inspired layouts
       </p>
+      <div>
     </td>
   </tr>
 </table>
