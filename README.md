@@ -25,7 +25,7 @@
 <table width="100%">
   <tr>
     <td width="54%" valign="top">
-      <p><strong>🚀 About Me</strong></p>
+      <h3>🚀 About Me</h3>
       <p>🎓 Studying <strong>Software Engineering &amp; Computer Science</strong> at the <strong>University of Plymouth</strong></p>
       <p>📱 Specializing in cross-platform mobile apps with <strong>Flutter &amp; Dart</strong></p>
       <p>🌐 Building full-stack web apps &amp; REST APIs using <strong>React, Node.js, Express, C# .NET &amp; MongoDB</strong></p>
@@ -33,30 +33,26 @@
       <p>🛠️ Customizing workflows — from tweaking <strong>Windows 11 with Windhawk</strong> to UI prototyping in <strong>Figma</strong></p>
     </td>
     <td width="46%" valign="top">
-      <p><strong>🌱 Currently Exploring</strong></p>
+      <h3>🌱 Currently Exploring</h3>
       <p>
         ⚙️ <strong>Advanced C# .NET Web APIs</strong><br />
-        <small>Architecting complex validation logic and rule compliance</small>
+        Architecting complex validation logic and rule compliance
       </p>
       <p>
         🤖 <strong>AI Endpoint Integrations</strong><br />
-        <small>Embedding intelligent features inside cross-platform mobile apps</small>
+        Embedding intelligent features inside cross-platform mobile apps
       </p>
       <p>
         🔌 <strong>IoT Integrations</strong><br />
-        <small>Connecting hardware workflows to responsive user interfaces</small>
+        Connecting hardware workflows to responsive user interfaces
       </p>
       <p>
         🎨 <strong>Minimal UI Systems</strong><br />
-        <small>Designing clean, responsive prototypes and motion-inspired layouts</small>
+        Designing clean, responsive prototypes and motion-inspired layouts
       </p>
     </td>
   </tr>
 </table>
-
-<p>
-  <img src="./assets/divider.svg" width="100%" alt="" />
-</p>
 
 ## 💻 Tech Stack
 
@@ -89,10 +85,6 @@
   </p>
 
 </div>
-
-<p>
-  <img src="./assets/divider.svg" width="100%" alt="" />
-</p>
 
 ## 📊 GitHub Analytics
 
