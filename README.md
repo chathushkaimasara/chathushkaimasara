@@ -25,6 +25,7 @@
 <table width="100%">
   <tr>
     <td width="54%" valign="top">
+    <div>
       <p><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/heading-about-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/heading-about-light.svg" /><img src="./assets/heading-about-dark.svg" height="24" alt="About Me" /></picture></p>
       <p>🎓 Studying <strong>Software Engineering &amp; Computer Science</strong> at the <strong>University of Plymouth</strong></p>
       <p>📱 Specializing in cross-platform mobile apps with <strong>Flutter &amp; Dart</strong></p>
