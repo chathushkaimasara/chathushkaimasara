@@ -1,28 +1,24 @@
 <div align="center">
 
-  <img src="./assets/banner.svg" width="100%" alt="Chathushka Imasara — Software Engineering & Computer Science" />
-
-  <br /><br />
+  <p>
+    <img src="./assets/banner.svg" width="100%" alt="Chathushka Imasara — Software Engineering & Computer Science" />
+  </p>
 
   <p>
     Crafting seamless <strong>cross-platform mobile experiences</strong>, <strong>full-stack web applications</strong>, and <strong>IoT &amp; AI-connected software</strong> — blending clean engineering with UI prototyping and visual craft.
   </p>
 
   <p>
-    <a href="https://lk.linkedin.com/in/chathushka-imasara-570b3b304" target="_blank">
-      <img src="https://img.shields.io/badge/LinkedIn-Connect-5E81AC?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzg4QzBEMCI%2BPHBhdGggZD0iTTE5IDNhMiAyIDAgMCAxIDIgMnYxNGEyIDIgMCAwIDEtMiAySDVhMiAyIDAgMCAxLTItMlY1YTIgMiAwIDAgMSAyLTJoMTRtLS41IDE1LjV2LTUuM2EzLjI2IDMuMjYgMCAwIDAtMy4yNi0zLjI2Yy0uODUgMC0xLjg0LjUyLTIuMjggMS4zdi0xLjExaC0yLjc5djguMzdoMi43OXYtNC45M2MwLS43Ny42Mi0xLjQgMS4zOS0xLjRhMS40IDEuNCAwIDAgMSAxLjQgMS40djQuOTNoMi43NU02Ljg4IDguNTZhMS42OCAxLjY4IDAgMCAwIDEuNjgtMS42OGMwLS45My0uNzUtMS42OS0xLjY4LTEuNjlhMS42OSAxLjY5IDAgMCAwLTEuNjkgMS42OWMwIC45My43NiAxLjY4IDEuNjkgMS42OG0xLjM5IDkuOTR2LTguMzdINS41djguMzdoMi43N3oiLz48L3N2Zz4%3D&labelColor=2E3440" alt="Connect on LinkedIn" />
-    </a>
+    <a href="https://lk.linkedin.com/in/chathushka-imasara-570b3b304" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-Connect-5E81AC?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzg4QzBEMCI%2BPHBhdGggZD0iTTE5IDNhMiAyIDAgMCAxIDIgMnYxNGEyIDIgMCAwIDEtMiAySDVhMiAyIDAgMCAxLTItMlY1YTIgMiAwIDAgMSAyLTJoMTRtLS41IDE1LjV2LTUuM2EzLjI2IDMuMjYgMCAwIDAtMy4yNi0zLjI2Yy0uODUgMC0xLjg0LjUyLTIuMjggMS4zdi0xLjExaC0yLjc5djguMzdoMi43OXYtNC45M2MwLS43Ny42Mi0xLjQgMS4zOS0xLjRhMS40IDEuNCAwIDAgMSAxLjQgMS40djQuOTNoMi43NU02Ljg4IDguNTZhMS42OCAxLjY4IDAgMCAwIDEuNjgtMS42OGMwLS45My0uNzUtMS42OS0xLjY4LTEuNjlhMS42OSAxLjY5IDAgMCAwLTEuNjkgMS42OWMwIC45My43NiAxLjY4IDEuNjkgMS42OG0xLjM5IDkuOTR2LTguMzdINS41djguMzdoMi43N3oiLz48L3N2Zz4%3D&labelColor=2E3440" alt="Connect on LinkedIn" /></a>
     &nbsp;
-    <a href="https://github.com/chathushkaimasara?tab=followers" target="_blank">
-      <img src="https://img.shields.io/github/followers/chathushkaimasara?label=GitHub%20Followers&style=for-the-badge&logo=github&logoColor=88C0D0&color=3B4252&labelColor=2E3440" alt="GitHub Followers" />
-    </a>
+    <a href="https://github.com/chathushkaimasara?tab=followers" target="_blank"><img src="https://img.shields.io/github/followers/chathushkaimasara?label=GitHub%20Followers&style=for-the-badge&logo=github&logoColor=88C0D0&color=3B4252&labelColor=2E3440" alt="GitHub Followers" /></a>
   </p>
 
 </div>
 
-<br />
-
-<img src="./assets/divider.svg" width="100%" alt="" />
+<p>
+  <img src="./assets/divider.svg" width="100%" alt="" />
+</p>
 
 ## 👋 Overview
 
@@ -30,40 +26,44 @@
   <tr>
     <td width="54%" valign="top">
       <p><strong>🚀 About Me</strong></p>
-      <p>
-        🎓 Studying <strong>Software Engineering &amp; Computer Science</strong> at the <strong>University of Plymouth</strong><br /><br />
-        📱 Specializing in cross-platform mobile apps with <strong>Flutter &amp; Dart</strong><br /><br />
-        🌐 Building full-stack web apps &amp; REST APIs using <strong>React, Node.js, Express, C# .NET &amp; MongoDB</strong><br /><br />
-        🎬 Video editing &amp; kinetic typography in <strong>DaVinci Resolve</strong><br /><br />
-        🛠️ Customizing workflows — from tweaking <strong>Windows 11 with Windhawk</strong> to UI prototyping in <strong>Figma</strong>
-      </p>
+      <p>🎓 Studying <strong>Software Engineering &amp; Computer Science</strong> at the <strong>University of Plymouth</strong></p>
+      <p>📱 Specializing in cross-platform mobile apps with <strong>Flutter &amp; Dart</strong></p>
+      <p>🌐 Building full-stack web apps &amp; REST APIs using <strong>React, Node.js, Express, C# .NET &amp; MongoDB</strong></p>
+      <p>🎬 Video editing &amp; kinetic typography in <strong>DaVinci Resolve</strong></p>
+      <p>🛠️ Customizing workflows — from tweaking <strong>Windows 11 with Windhawk</strong> to UI prototyping in <strong>Figma</strong></p>
     </td>
     <td width="46%" valign="top">
       <p><strong>🌱 Currently Exploring</strong></p>
       <p>
         ⚙️ <strong>Advanced C# .NET Web APIs</strong><br />
-        <sub>Architecting complex validation logic and rule compliance</sub><br /><br />
+        <small>Architecting complex validation logic and rule compliance</small>
+      </p>
+      <p>
         🤖 <strong>AI Endpoint Integrations</strong><br />
-        <sub>Embedding intelligent features inside cross-platform mobile apps</sub><br /><br />
+        <small>Embedding intelligent features inside cross-platform mobile apps</small>
+      </p>
+      <p>
         🔌 <strong>IoT Integrations</strong><br />
-        <sub>Connecting hardware workflows to responsive user interfaces</sub><br /><br />
+        <small>Connecting hardware workflows to responsive user interfaces</small>
+      </p>
+      <p>
         🎨 <strong>Minimal UI Systems</strong><br />
-        <sub>Designing clean, responsive prototypes and motion-inspired layouts</sub>
+        <small>Designing clean, responsive prototypes and motion-inspired layouts</small>
       </p>
     </td>
   </tr>
 </table>
 
-<br />
-
-<img src="./assets/divider.svg" width="100%" alt="" />
+<p>
+  <img src="./assets/divider.svg" width="100%" alt="" />
+</p>
 
 ## 💻 Tech Stack
 
 <div align="center">
 
+  <h6>MOBILE &amp; FRONTEND</h6>
   <p>
-    <sub><strong>MOBILE &amp; FRONTEND</strong></sub><br />
     <img src="https://img.shields.io/badge/Dart-2E3440?style=for-the-badge&logo=dart&logoColor=0175C2" alt="Dart" />
     <img src="https://img.shields.io/badge/Flutter-2E3440?style=for-the-badge&logo=flutter&logoColor=54C5F8" alt="Flutter" />
     <img src="https://img.shields.io/badge/React-2E3440?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
@@ -72,8 +72,8 @@
     <img src="https://img.shields.io/badge/CSS3-2E3440?style=for-the-badge&logo=css&logoColor=38BDF8" alt="CSS3" />
   </p>
 
+  <h6>BACKEND &amp; DATABASES</h6>
   <p>
-    <sub><strong>BACKEND &amp; DATABASES</strong></sub><br />
     <img src="https://img.shields.io/badge/Node.js-2E3440?style=for-the-badge&logo=nodedotjs&logoColor=5FA04E" alt="Node.js" />
     <img src="https://img.shields.io/badge/Express.js-2E3440?style=for-the-badge&logo=express&logoColor=ECEFF4" alt="Express.js" />
     <img src="https://img.shields.io/badge/C%23%20.NET-2E3440?style=for-the-badge&logo=dotnet&logoColor=A78BFA" alt="C# .NET" />
@@ -81,8 +81,8 @@
     <img src="https://img.shields.io/badge/MongoDB-2E3440?style=for-the-badge&logo=mongodb&logoColor=47A248" alt="MongoDB" />
   </p>
 
+  <h6>TOOLS &amp; DESIGN</h6>
   <p>
-    <sub><strong>TOOLS &amp; DESIGN</strong></sub><br />
     <img src="https://img.shields.io/badge/Figma-2E3440?style=for-the-badge&logo=figma&logoColor=F24E1E" alt="Figma" />
     <img src="https://img.shields.io/badge/Git-2E3440?style=for-the-badge&logo=git&logoColor=F05032" alt="Git" />
     <img src="https://img.shields.io/badge/DaVinci_Resolve-2E3440?style=for-the-badge&logo=davinciresolve&logoColor=FF5555" alt="DaVinci Resolve" />
@@ -90,9 +90,9 @@
 
 </div>
 
-<br />
-
-<img src="./assets/divider.svg" width="100%" alt="" />
+<p>
+  <img src="./assets/divider.svg" width="100%" alt="" />
+</p>
 
 ## 📊 GitHub Analytics
 
@@ -101,6 +101,6 @@
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=chathushkaimasara&layout=compact&langs_count=8&theme=nord&hide_border=true&border_radius=8" height="185" alt="Top Languages" />
 </p>
 
-<br />
-
-<img src="./assets/footer.svg" width="100%" alt="" />
+<p>
+  <img src="./assets/footer.svg" width="100%" alt="" />
+</p>
