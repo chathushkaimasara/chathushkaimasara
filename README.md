@@ -25,8 +25,7 @@
 <table width="100%">
   <tr>
     <td width="54%" valign="top">
-    <div>
-      <p><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/heading-about-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/heading-about-light.svg" /><img src="./assets/heading-about-dark.svg" height="24" alt="About Me" /></picture></p>
+      <p><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/heading-about-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/heading-about-light.svg" /><img src="./assets/heading-about-dark.svg" height="30" alt="About Me" /></picture></p>
       <p>🎓 Studying <strong>Software Engineering &amp; Computer Science</strong> at the <strong>University of Plymouth</strong></p>
       <p>📱 Specializing in cross-platform mobile apps with <strong>Flutter &amp; Dart</strong></p>
       <p>🌐 Building full-stack web apps &amp; REST APIs using <strong>React, Node.js, Express, C# .NET &amp; MongoDB</strong></p>
@@ -34,7 +33,7 @@
       <p>🛠️ Customizing workflows — from tweaking <strong>Windows 11 with Windhawk</strong> to UI prototyping in <strong>Figma</strong></p>
     </td>
     <td width="46%" valign="top">
-      <p><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/heading-exploring-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/heading-exploring-light.svg" /><img src="./assets/heading-exploring-dark.svg" height="24" alt="Currently Exploring" /></picture></p>
+      <p><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/heading-exploring-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/heading-exploring-light.svg" /><img src="./assets/heading-exploring-dark.svg" height="30" alt="Currently Exploring" /></picture></p>
       <p>
         ⚙️ <strong>Advanced C# .NET Web APIs</strong><br />
         Architecting complex validation logic and rule compliance
